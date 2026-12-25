@@ -12,7 +12,7 @@ export interface StackConfig {
 
 export const LINKS = {
   npm: "https://www.npmjs.com/package/@aditya3012singh/create-base-backend",
-  cliRepo: "https://github.com/aditya3012singh/create-base-backend",
+  cliRepo: "https://github.com/aditya3012singh",
   tsRepo: "https://github.com/aditya3012singh/production-express-typescript-starter",
   jsRepo: "https://github.com/aditya3012singh/initial-backend-js",
   cliCommand: "npx @aditya3012singh/create-base-backend",

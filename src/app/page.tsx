@@ -173,17 +173,7 @@ export default async function Home() {
                   GitHub
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
-                <Link
-                  href="/themes"
-                  className="inline-flex items-center gap-1 border-b pb-0.5 text-sm transition hover:opacity-70"
-                  style={{
-                    color: "var(--muted)",
-                    borderColor: "var(--border)",
-                  }}
-                >
-                  Themes
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </Link>
+                
               </div>
             </div>
 
@@ -435,7 +425,7 @@ export default async function Home() {
         </section>
 
         {/* Repositories */}
-        <section className="py-24">
+        {/* <section className="py-24">
           <div className="mx-auto max-w-5xl px-6">
             <p
               className="font-mono text-[11px] uppercase tracking-[0.14em]"
@@ -512,7 +502,7 @@ export default async function Home() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
       </main>
 
       <footer

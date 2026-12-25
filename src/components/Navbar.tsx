@@ -14,11 +14,11 @@ export function Navbar({ version }: NavbarProps) {
   const pathname = usePathname();
   const { mode, toggleMode } = useTheme();
 
-  const navItems = [
+  const navItems: { href: string; label: string; active?: boolean }[] = [
     { href: "/#explorer", label: "Explorer" },
     { href: "/#architecture", label: "Architecture" },
     { href: "/#guide", label: "Guide" },
-    { href: "/themes", label: "Themes", active: pathname === "/themes" },
+    // { href: "/themes", label: "Themes", active: pathname === "/themes" },
   ];
 
   return (
